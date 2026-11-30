@@ -1,0 +1,6 @@
+{
+  "name": "Explore with TALKIE TALKIE ♡",
+  "description": "Talk less. Explore more. Your AI Voice Exploration buddy😉.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
